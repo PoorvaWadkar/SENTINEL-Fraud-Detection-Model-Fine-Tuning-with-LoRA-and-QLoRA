@@ -240,11 +240,9 @@ Based on the observed results:
 
 ### Which approach performed better?
 
-For a recall-oriented fraud REVIEW workflow, **LoRA is the stronger candidate** based on the current holdout results. It detected a larger proportion of fraud transactions and achieved better PR-AUC.
+For a recall-oriented fraud REVIEW workflow, **LoRA is the stronger candidate** based on the current holdout results. It detected a larger proportion of fraud transactions and achieved better PR-AUC. QLoRA offered slightly better REVIEW precision and lower false positive rate. However, these results do not establish that either model is ready for production. The observed PR-AUC values are below the project's target of 0.80, and a comparison against the XGBoost baseline is still necessary before making a final deployment decision.
 
-QLoRA offered slightly better REVIEW precision and lower false positive rate.
-
-However, these results do not establish that either model is ready for production. The observed PR-AUC values are below the project's target of 0.80, and a comparison against the XGBoost baseline is still necessary before making a final deployment decision.
+Still the LoRA can be preffered for further production evaluation due to its lower training cost, subject to validation performance, inference latency and memory benchmarks.
 
 ### GPU cost and next experiment:
 
